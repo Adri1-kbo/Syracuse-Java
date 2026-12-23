@@ -16,9 +16,15 @@ public class SuiteSyracuse {
      */
     public static void main(String[] args) {
         Scanner clavier = new Scanner(System.in);
+        long n = 0;
+        while (n <= 0) {
         System.out.print("Entrez un entier positif");
-        long n = clavier.nextLong();
-        
+        if (clavier.hasNextLong()) {
+        n = clavier.nextLong();
+       } else {
+            clavier.next(); //la saisie incorrecte n'est pas prise en compte
+        }
+    }    
         int NBetapes = 0;
         long ValMax = n;
         
