@@ -19,6 +19,9 @@ public class SuiteSyracuse {
         System.out.print("Entrez un entier positif");
         long n = clavier.nextLong();
         
+        int NBetapes = 0;
+        long ValMax = n;
+        
         System.out.println(n);
         while (n>1) {
             if (n % 2 == 0) {
@@ -27,10 +30,20 @@ public class SuiteSyracuse {
                 n = 3 * n + 1;
             }
             System.out.print(" => " + n);
+            
+            NBetapes++;
+            if (n > ValMax) {
+                ValMax = n;
+            }
+                
         }
         System.out.println();
+        System.out.println("Nombre d'etapes : " + NBetapes);
+        System.out.println("Plus haute valeur atteinte : " + ValMax);
     }
-}
+}    
+    
+
             
                 
             
