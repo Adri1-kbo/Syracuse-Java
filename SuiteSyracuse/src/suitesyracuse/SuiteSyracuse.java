@@ -3,6 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
 package suitesyracuse;
+import java.util.Scanner;
 
 /**
  *
@@ -14,7 +15,27 @@ public class SuiteSyracuse {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        Scanner clavier = new Scanner(System.in);
+        System.out.print("Entrez un entier positif");
+        long n = clavier.nextLong();
+        
+        System.out.println(n);
+        while (n>1) {
+            if (n % 2 == 0) {
+                n = n / 2;
+        } else {
+                n = 3 * n + 1;
+            }
+            System.out.print(" => " + n);
+        }
+        System.out.println();
     }
-    
 }
+            
+                
+            
+        
+        
+    
+    
+
